@@ -1,0 +1,10 @@
+# Personal trade journal (stays on your PC)
+journal.csv
+# Python caches
+__pycache__/
+*.pyc
+# Abandoned Android build experiment
+android-app/
+# Personal Claude Code / Streamlit settings and secrets
+.claude/
+.streamlit/secrets.toml
